@@ -270,7 +270,8 @@
             border: 1.5px solid var(--gold-accent);
             border-radius: 10px;
             padding: 8px 6px;
-            min-width: 124px;
+            min-width: 132px;
+            max-width: 165px;
             z-index: 5;
         }
 
@@ -282,7 +283,7 @@
             font-size: 0.7rem;
             color: #5c4732;
             background: #f3e9d2;
-            padding: 2px 6px;
+            padding: 3px 6px;
             border-radius: 6px;
             margin-bottom: 5px;
             font-weight: 700;
@@ -298,7 +299,7 @@
             margin: 2px 0;
             width: 100%;
             text-align: center;
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: var(--text-dark);
         }
@@ -367,12 +368,54 @@
 <script>
     const familyData = {
         wife1Children: [
-            { name: "سعاد قاسم", role: "ابنة", mother: "", children: [] }
+            {
+                name: "سعاد قاسم",
+                role: "ابنة",
+                mother: "",
+                children: [
+                    "وليد قاسم المصباحي"
+                ]
+            }
         ],
         wife2Children: [
-            { name: "عبد الله قاسم", role: "ابن", mother: "", children: [] },
-            { name: "عبد الكريم قاسم", role: "ابن", mother: "", children: [] },
-            { name: "نجاة قاسم", role: "ابنة", mother: "", children: [] },
+            {
+                name: "عبد الله قاسم",
+                role: "ابن",
+                mother: "",
+                children: [
+                    "فيصل عبد الله",
+                    "دعاء عبد الله",
+                    "فؤاد عبد الله",
+                    "نداء عبد الله",
+                    "عبد الرحمن عبد الله",
+                    "غيداء عبد الله"
+                ]
+            },
+            {
+                name: "عبد الكريم قاسم",
+                role: "ابن",
+                mother: "",
+                children: [
+                    "شادي عبد الكريم",
+                    "شادية عبد الكريم"
+                ]
+            },
+            {
+                name: "نجاة قاسم",
+                role: "ابنة",
+                mother: "الأب: حميد سالم المصباحي",
+                children: [
+                    "تهاني حميد سالم المصباحي",
+                    "أماني حميد سالم المصباحي",
+                    "أحمد حميد سالم المصباحي",
+                    "سوسن حميد سالم المصباحي",
+                    "محمد حميد سالم المصباحي",
+                    "معتز حميد سالم المصباحي",
+                    "إسراء حميد سالم المصباحي",
+                    "ماجد حميد سالم المصباحي",
+                    "شيمونة حميد سالم المصباحي"
+                ]
+            },
             {
                 name: "عبد الملك قاسم",
                 role: "ابن",
@@ -386,21 +429,53 @@
                     "عبد الله عبد الملك"
                 ]
             },
-            { name: "عادل قاسم", role: "ابن", mother: "", children: [] },
+            {
+                name: "عادل قاسم",
+                role: "ابن",
+                mother: "",
+                children: [
+                    "عبد الله عادل",
+                    "هالة عادل"
+                ]
+            },
             { name: "محمد قاسم", role: "ابن", mother: "", children: [] },
-            { name: "نوال قاسم", role: "ابنة", mother: "", children: [] },
+            {
+                name: "نوال قاسم",
+                role: "ابنة",
+                mother: "",
+                children: [
+                    "عصام عبد الله سالم المصباحي",
+                    "سحر عبد الله سالم المصباحي",
+                    "سهام علي",
+                    "أسماء علي",
+                    "سامي علي",
+                    "هشام علي",
+                    "جود علي"
+                ]
+            },
             { name: "مراد قاسم", role: "ابن", mother: "", children: [] },
             {
                 name: "هاني قاسم",
                 role: "ابن",
                 mother: "الأم: خديجة عمر الحطامي",
                 children: [
-                    "حنين خديجة عمر الحطامي",
-                    "حلا خديجة عمر الحطامي",
-                    "قصي خديجة عمر الحطامي"
+                    "حنين هاني",
+                    "حلا هاني",
+                    "قصي هاني"
                 ]
             },
-            { name: "عبير قاسم", role: "ابنة", mother: "", children: [] }
+            {
+                name: "عبير قاسم",
+                role: "ابنة",
+                mother: "الأب: هلال عياش",
+                children: [
+                    "يارا هلال عياش",
+                    "ريما هلال عياش",
+                    "جولي هلال عياش",
+                    "فرح هلال عياش",
+                    "آية هلال عياش"
+                ]
+            }
         ]
     };
 
@@ -533,7 +608,7 @@
     const canvas = document.getElementById('treeCanvas');
 
     function changeZoom(delta) {
-        currentZoom = Math.min(1.5, Math.max(0.45, +(currentZoom + delta).toFixed(2)));
+        currentZoom = Math.min(1.5, Math.max(0.4, +(currentZoom + delta).toFixed(2)));
         canvas.style.transform = `scale(${currentZoom})`;
     }
 
